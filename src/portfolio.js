@@ -8,7 +8,7 @@ import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your
 // Image imports
 import byuMedallionNavy from "./assets/images/byuMedallionNavy.png";
 import greenixLogo from "./assets/images/greenix.jpg";
-import merrillWoodworkingLogo from "./assets/images/merrillWoodworking.png";
+import pageBreakerDemo from "./assets/images/pageBreakerDemo.gif";
 import chessScreenshot from "./assets/images/chessScreenshot.png";
 import byuDevelopers from "./assets/images/byuDevelopers.png";
 import pantryPal from "./assets/images/pantryPal.png";
@@ -155,30 +155,23 @@ const workExperiences = {
       role: "Landscape Designer",
       company: "Brigham Young University",
       companylogo: byuMedallionNavy, // TODO: add logo or replace with a generic icon
-      date: "2023 - present",
+      date: "Sep 2023 – Aug 2026",
       desc: "",
       descBullets: [
         "Managed complex, multi-step projects requiring precise planning, prioritization, execution, and teamwork",
-        "Developing strong problem-solving and organizational skills that translate directly to software development workflows."
+        "Developed strong problem-solving and organizational skills that translate directly to software development workflows."
       ]
     },
     {
       role: "Area Manager (Leadership & Ops)",
       company: "Greenix Pest Control",
       companylogo: greenixLogo, // TODO: add logo or replace with a generic icon
-      date: "2023",
+      date: "May 2023 – Aug 2023",
       desc: "Led outreach, scheduling, and service quality; met sales targets and coordinated multi-team logistics.",
       descBullets: [
         "Managed schedules and delivery of services; revenue milestones achieved",
         "Built communication and leadership skills under pressure"
       ]
-    },
-    {
-      role: "Operations & Manufacturing Assistant",
-      company: "Merrill Woodworking",
-      companylogo: merrillWoodworkingLogo,
-      date: "Oct 2022 – Dec 2022",
-      desc: "Team-based production, materials management, and quality control to improve efficiency."
     }
     // {
     //   role: "Distribution Associate",
@@ -239,6 +232,7 @@ const bigProjects = {
       ]
     },
     {
+      image: pageBreakerDemo,
       projectName: "Page Breaker",
       projectDesc:
         "A Chrome extension that turns any web page into a destructible pixel-art platformer. A companion agent harness plans, builds, reviews and repairs the extension automatically.",
