@@ -33,7 +33,7 @@ const greeting = {
   username: "Kaden Bradshaw",
   title: "Hey, I'm Kaden!",
   subTitle: emoji(
-    "Computer Science student at Brigham Young University (Bioinformatics emphasis) and software engineer. I build reliable backend systems and tools for AI agents, and I test them thoroughly."
+    "Computer Science student at Brigham Young University (Bioinformatics emphasis) and software engineer. I build reliable backend systems and tools for AI agents, and I test them thoroughly. Off the clock, I enjoy a good sojourn in the wilderness and some well-timed sarcasm."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button. this link doesn't need to be replaced to get your resume in the site. Follow the README instructions for that.
@@ -72,7 +72,8 @@ const skillsSection = {
     ),
     emoji(
       "⚡ Develop test-first, with CI gates, mutation testing and monitoring (Sentry, Grafana)"
-    )
+    ),
+    emoji("⚡ Turn any web page into a platformer (ask me about Page Breaker)")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -391,7 +392,8 @@ const resumeSection = {
 // Update this section even if you have github linked, in case the linking fails
 const contactInfo = {
   title: emoji("Contact Me ☏"),
-  subtitle: "Open to internships, research, and junior roles. Let’s chat!",
+  subtitle:
+    "Open to internships and new-grad roles. I reply faster than my CI pipeline.",
   number: "+1(208)970-4724",
   email_address: "kdnbradshaw@gmail.com"
 };
