@@ -12,6 +12,8 @@ import merrillWoodworkingLogo from "./assets/images/merrillWoodworking.png";
 import chessScreenshot from "./assets/images/chessScreenshot.png";
 import byuDevelopers from "./assets/images/byuDevelopers.png";
 import pantryPal from "./assets/images/pantryPal.png";
+import sessionRelay from "./assets/images/sessionRelay.png";
+import softwareEngineerIcon from "./assets/images/softwareEngineer.png";
 
 // Splash Screen
 
@@ -31,7 +33,7 @@ const greeting = {
   username: "Kaden Bradshaw",
   title: "Hey, I'm Kaden!",
   subTitle: emoji(
-    "Junior Computer Science student at Brigham Young University (Bioinformatics emphasis). I build clean, reliable software and I'm anxious to contribute--especially when it comes to emerging technologies."
+    "Computer Science student at Brigham Young University (Bioinformatics emphasis) and software engineer. I build reliable backend systems and tools for AI agents, and I test them thoroughly."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button. this link doesn't need to be replaced to get your resume in the site. Follow the README instructions for that.
@@ -42,7 +44,7 @@ const greeting = {
 
 const socialMediaLinks = {
   github: "https://github.com/kdb82",
-  // linkedin: "https://www.linkedin.com/in/jacob-nef/",
+  linkedin: "https://www.linkedin.com/in/kaden-bradshaw-06988a255",
   gmail: "kdnbradshaw@gmail.com",
   //gitlab: "https://gitlab.com/saadpasta",
   //facebook: "https://www.facebook.com/saad.pasta7",
@@ -57,63 +59,38 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle:
-    "FULL-STACK-LEANING CS STUDENT WITH STRONG FUNDAMENTALS & CURIOSITY",
+  subTitle: "BACKEND, CLOUD AND AI AGENT ENGINEERING",
   skills: [
     emoji(
-      "⚡ Implement data structures/algorithms for in Python, C, C++, and Java"
+      "⚡ Build backend services and data pipelines with Python, FastAPI, Node.js and PostgreSQL"
     ),
     emoji(
-      "⚡ Write hundreds of unit tests in Java and TypeScript to catch edge cases"
+      "⚡ Run event-driven systems on AWS (SQS, ECS Fargate, RDS, S3, CloudWatch) with Docker and Terraform"
     ),
-    emoji("⚡ Translate real-world needs into shipped features"),
-    emoji("⚡ Statistical analysis and modeling of biological data with R.")
+    emoji(
+      "⚡ Build AI agents and tools: tool calling, MCP servers, retrieval (RAG) and LLM-as-judge evaluation"
+    ),
+    emoji(
+      "⚡ Develop test-first, with CI gates, mutation testing and monitoring (Sentry, Grafana)"
+    )
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
-    {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {skillName: "R", fontAwesomeClassname: "fas fa-chart-line"},
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
+    {skillName: "Python", fontAwesomeClassname: "fab fa-python"},
+    {skillName: "TypeScript / JavaScript", fontAwesomeClassname: "fab fa-js"},
+    {skillName: "React", fontAwesomeClassname: "fab fa-react"},
+    {skillName: "Node.js", fontAwesomeClassname: "fab fa-node-js"},
+    {skillName: "PostgreSQL / SQL", fontAwesomeClassname: "fas fa-database"},
+    {skillName: "AWS", fontAwesomeClassname: "fab fa-aws"},
+    {skillName: "Docker", fontAwesomeClassname: "fab fa-docker"},
+    {skillName: "Linux", fontAwesomeClassname: "fab fa-linux"},
+    {skillName: "GitHub Actions", fontAwesomeClassname: "fab fa-github"},
+    {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"},
     {skillName: "Java", fontAwesomeClassname: "fab fa-java"},
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    },
-    {skillName: "C++", fontAwesomeClassname: "fas fa-code"},
-    {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"}
-    // {
-    //   skillName: "docker",
-    //   fontAwesomeClassname: "fab fa-docker"
-    // }
-    // {
-    //   skillName: "nodejs",
-    //   fontAwesomeClassname: "fab fa-node"
-    // },
-    // {
-    //   skillName: "swift",
-    //   fontAwesomeClassname: "fab fa-swift"
-    // },
+    {skillName: "C++", fontAwesomeClassname: "fas fa-code"}
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -131,9 +108,9 @@ const educationInfo = {
       subHeader:
         "Bachelor of Science in Computer Science (Bioinformatics Emphasis)",
       duration: "January 2023 - April 2027 (expected)",
-      desc: "GPA 3.8; coursework in Data Structures, Computational Biology, Web Design.",
+      desc: "GPA 3.8/4.0. Coursework: Agent Engineering, Algorithm Design and Analysis, Data Structures, Systems Programming, Computational Linear Algebra, QA/DevOps.",
       descBullets: [
-        "Projects spanning algorithms, data analysis tooling, and image processing apps",
+        "Projects in AI agents, backend services, DevOps and bioinformatics algorithms",
         "Fluent in Portuguese; leadership & mentoring experience"
       ]
     }
@@ -145,9 +122,12 @@ const educationInfo = {
 const techStack = {
   viewSkillBars: true,
   experience: [
-    {Stack: "Python / Java / C / C++", progressPercentage: "80%"},
-    {Stack: "React / Node / Web", progressPercentage: "70%"},
-    {Stack: "Data / SQL / Scripting", progressPercentage: "60%"}
+    {
+      Stack: "Backend (Python / FastAPI / PostgreSQL)",
+      progressPercentage: "85%"
+    },
+    {Stack: "Cloud & DevOps (AWS / Docker / CI)", progressPercentage: "75%"},
+    {Stack: "Frontend (React / TypeScript)", progressPercentage: "70%"}
   ],
   displayCodersrank: false
 };
@@ -158,8 +138,22 @@ const workExperiences = {
   display: true,
   experience: [
     {
+      role: "Software Engineer",
+      company: "Byld Blue",
+      companylogo: softwareEngineerIcon,
+      date: "Aug 2026 – Dec 2026",
+      desc: "Backend and cloud work on an event-driven AWS platform with PostgreSQL.",
+      descBullets: [
+        "Cut silent message loss in an AWS SQS pipeline from 14 messages a day to zero, with exactly-once device-command delivery across restarts",
+        "Made a third-party CRM data sync reliable for 22,000+ customer accounts with set-based SQL, streaming, batching and retry backoff",
+        "Replaced a health monitor that never reported a failure with work-based heartbeats, queue-age alarms and Sentry error tracking",
+        "Brought 571 never-run tests into required CI and shipped 340 merged pull requests in four months",
+        "Built an LLM-as-judge pipeline that grades every production AI reply on a five-measure rubric"
+      ]
+    },
+    {
       role: "Landscape Designer",
-      company: "Brigham Young Univerity",
+      company: "Brigham Young University",
       companylogo: byuMedallionNavy, // TODO: add logo or replace with a generic icon
       date: "2023 - present",
       desc: "",
@@ -214,30 +208,62 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Main Projects / Startups",
-  subtitle: "SELECTED PERSONAL AND SCHOOL PROJECTS",
+  title: "Featured Projects",
+  subtitle: "RECENT PERSONAL AND SCHOOL PROJECTS",
   projects: [
     {
-      image: chessScreenshot,
-      projectName: "Chess Game",
+      image: sessionRelay,
+      projectName: "SessionRelay",
       projectDesc:
-        "Features a networked client-server architecture, with a command-line client, a server to manage users and games, and shared modules for implementing chess rules and game state management.",
+        "Turns Claude Code and Codex sessions into short, verified handoffs that any AI agent can search and pick up. A 7-stage pipeline removes secrets before anything leaves the machine. Built with FastAPI, PostgreSQL (pgvector) and Docker, tested with 601 pytest tests plus mutation testing, and deployed on AWS.",
       footerLink: [
-        {
-          name: "See Github",
-          url: "http://github.com/kdb82/chess"
-        }
-        //  you can add extra buttons here.
+        {name: "See Github", url: "https://github.com/kdb82/SessionRelay"}
+      ]
+    },
+    {
+      projectName: "WeekFeed",
+      projectDesc:
+        "A local-first app that turns git commits and notes into standups and weekly updates. Includes a tool-calling agent whose changes can be undone and a search over your own history that cites its sources. Built with FastAPI, SQLite FTS5, React and TypeScript.",
+      footerLink: [
+        {name: "See Github", url: "https://github.com/kdb82/WeekFeed"}
       ]
     },
     {
       image: pantryPal,
-      projectName: "StartupPantryPal",
+      projectName: "PantryPal",
       projectDesc:
-        "A pantry tracker and recipe generator powered by an LLM through the OpenRouter API. Manage ingredients and get AI-generated recipes from what you have on hand.",
+        "A social recipe and pantry app with an AI chef that runs 13 database tools from natural language. Finalist (top ~2% of 60 submissions). Built with React, 20+ REST endpoints and MongoDB, deployed on AWS.",
       footerLink: [
-        {name: "See Github", url: "https://github.com/kdb82/StartupPantryPal"}
+        {name: "See Github", url: "https://github.com/kdb82/StartupPantryPal"},
+        {name: "Live Site", url: "https://startup.pantrypal.click/login"}
       ]
+    },
+    {
+      projectName: "Page Breaker",
+      projectDesc:
+        "A Chrome extension that turns any web page into a destructible pixel-art platformer. A companion agent harness plans, builds, reviews and repairs the extension automatically.",
+      footerLink: [
+        {name: "See Github", url: "https://github.com/kdb82/page-breaker"},
+        {
+          name: "Agent Harness",
+          url: "https://github.com/kdb82/page-breaker-harness"
+        }
+      ]
+    },
+    {
+      projectName: "JevClassifier",
+      projectDesc:
+        "An escalation classifier that decides when a customer text needs a human. Compares a specialized judge model with a general-purpose LLM: about 34x faster and 5x cheaper per call.",
+      footerLink: [
+        {name: "See Github", url: "https://github.com/kdb82/JevClassifier"}
+      ]
+    },
+    {
+      image: chessScreenshot,
+      projectName: "Chess Game",
+      projectDesc:
+        "A multiplayer chess server and command-line client using HTTP and WebSocket, with database persistence and shared modules for chess rules and game state.",
+      footerLink: [{name: "See Github", url: "https://github.com/kdb82/chess"}]
     }
   ],
   display: true // Set false to hide this section, defaults to true
