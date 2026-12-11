@@ -6,3 +6,5 @@
 *.webp binary
 *.woff binary
 
+*.gif binary
+*.jpg binary
