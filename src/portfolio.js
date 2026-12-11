@@ -215,6 +215,14 @@ const bigProjects = {
       ]
     },
     {
+      projectName: "Agent Engineering",
+      projectDesc:
+        "A command-line AI agent I built step by step on the OpenAI Responses API: streaming chat with memory, a tool-call loop with bash and file tools, a decorator that turns typed Python functions into tool schemas, a GitHub MCP connection that asks before writing, and per-session cost tracking. Each step has a report on what I learned about LLM strengths and limits.",
+      footerLink: [
+        {name: "See Github", url: "https://github.com/kdb82/Agent-engineering"}
+      ]
+    },
+    {
       projectName: "WeekFeed",
       projectDesc:
         "A local-first app that turns git commits and notes into standups and weekly updates. Includes a tool-calling agent whose changes can be undone and a search over your own history that cites its sources. Built with FastAPI, SQLite FTS5, React and TypeScript.",
